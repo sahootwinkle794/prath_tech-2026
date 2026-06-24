@@ -5,7 +5,7 @@
    <section class="innerBanner">
       <div class="container-fluid width80">
          <div class="row">
-            <h6 style="letter-spacing: -1.5px;">Shaping ideas into impactful digital solutions.</h6>
+            <h6>Shaping ideas into impactful digital solutions.</h6>
             <h1 class="split">Empowering <br> Transformation</h1>
             <div class="bannerbtmtext">Excellence Through Innovation.<img src="images/career-user.webp" alt="prathtech"></div>
             <div><a href="ourservices" class="custombutton mt-4">View Our Services <img src="images/arrow.png"
@@ -23,7 +23,7 @@
             </div>
             <div class="col-lg-7 col-md-12">
                <div class="aboutcompany">
-                  <h3>We are a team of strategists, creatives, and
+                  <h3 class="com-h3">We are a team of strategists, creatives, and
                      technologists passionate about helping brands thrive in the digital world. </h3>
                   <p>Prath Technologies Private Limited (PrathTech) is an <strong>STPI registered</strong> IT
                      solutions and digital transformation company incorporated in July 2024 and headquartered in
@@ -106,8 +106,6 @@
                   <h6>Information Technology — Service Management</h6>
                </div>
             </div>
-
-
          </div>
       </div>
    </section>
@@ -131,11 +129,11 @@
             </div>
 
             <div class="col">
-               <img src="images/python_logo.svg" alt="pythonlogo">
+               <img src="images/python_logo.png" alt="pythonlogo">
             </div>
 
             <div class="col">
-               <img src="images/dotnet_logo.svg" alt="dotnetlogo">
+               <img src="images/dotnet_logo.png" alt="dotnetlogo">
             </div>
 
             <div class="col">

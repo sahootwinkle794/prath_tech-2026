@@ -293,6 +293,7 @@ $canonicalUrl = "https://prathtech.com/" . ($currentPage === 'index' ? '' : $cur
                      <div class="get_started_header ms-3">
                         <a class="btn" href="contact">
                            Get Started
+                           <img src="images/blackarrow.png" alt="prathtech" aria-hidden="true"> 
                         </a>
                      </div>
 

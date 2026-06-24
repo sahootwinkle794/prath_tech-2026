@@ -2,7 +2,7 @@
 <section class="innerBanner">
   <div class="container-fluid width80">
     <div class="row">
-      <h6 style="letter-spacing: -1.5px">Driving Business Success with</h6>
+      <h6>Driving Business Success with</h6>
       <h1>
         Intelligent <br />
         IT Solutions

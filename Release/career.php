@@ -57,7 +57,7 @@ if (!empty($data['message']['data'])) {
 <section class="innerBanner">
   <div class="container-fluid width80">
     <div class="row">
-      <h6 style="letter-spacing: -1.5px;">Your next career move starts here</h6>
+      <h6>Your next career move starts here</h6>
       <h1>Innovate <br>Succeed Grow</h1>
       <div class="bannerbtmtext">Build your future with us. <img src="images/career-user.webp" alt="prathtech"></div>
       <div>

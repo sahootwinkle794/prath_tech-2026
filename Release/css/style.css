@@ -43,7 +43,7 @@ h6 {
 h1 {
   font-size: 38px;
   font-weight: 300;
-  letter-spacing: -2.5px;
+  /* letter-spacing: -2.5px; */
 }
 
 .mt-8 {
@@ -64,7 +64,8 @@ h1 {
 
 .ftw400 {
   font-weight: 400;
-  font-size: 38px;
+  font-size: 33px;
+  letter-spacing: 0;
 }
 
 .subheading {
@@ -334,6 +335,7 @@ h1 {
 .ourapproachSection h2 {
   color: #fff;
   margin-bottom: 50px;
+  font-weight: 300;
 }
 
 .process-step {
@@ -575,7 +577,9 @@ section.letstalkSection:after {
   /* padding: 4rem 1rem;
      */
 }
-
+.fade-section ul{
+  margin-left: 20px;
+}
 /* Cards Wrapper */
 .cards {
   display: flex;
@@ -746,7 +750,7 @@ section.letstalkSection:after {
   font-size: 45px;
   font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -3px;
+  /* letter-spacing: -3px; */
   margin-bottom: 50px;
 }
 
@@ -832,18 +836,18 @@ footer {
 
 /* Left Column */
 .footer-left h2 {
-  font-size: 39px;
+  font-size: 33px;
   line-height: 52px;
   font-weight: 400;
   margin-bottom: 1.5rem;
   padding-right: 80px;
   color: #fff;
-  letter-spacing: -3px;
+  /* letter-spacing: -3px; */
 }
 
 .footer-left h5 {
   color: #ddd;
-  letter-spacing: -0.5px;
+  /* letter-spacing: -0.5px; */
   margin-top: -10px;
 }
 
@@ -1072,14 +1076,14 @@ footer hr {
   color: #000000;
   font-weight: 300;
   font-size: 20px;
-  letter-spacing: -0.2px;
+  letter-spacing: 0;
   margin-top: 200px;
 }
 
 .innerBanner h1 {
   font-size: 130px;
   font-family: "Geist", sans-serif !important;
-  letter-spacing: -5px;
+  /* letter-spacing: -5px; */
   font-weight: 500;
   line-height: 120px;
   color: #000000;
@@ -1142,7 +1146,7 @@ footer hr {
   font-size: 17px;
   font-weight: 400;
   line-height: 1.4;
-  letter-spacing: -0.9px;
+  letter-spacing: 0;
   line-height: 22px;
   font-weight: 500;
 }
@@ -1228,7 +1232,9 @@ footer hr {
   font-size: 16px;
   line-height: 28px;
 }
-
+h3.com-h3 {
+    font-size: 26px;
+}
 .about-bottom-slider {
   background: url(../images/about-inner-banner.jpg) no-repeat;
   height: 70vh;
@@ -1257,7 +1263,7 @@ footer hr {
 .aboutsliderContent h3 {
   color: #fff;
   font-weight: 300;
-  font-size: 24px;
+  font-size: 22px;
   line-height: 33px;
 }
 
@@ -2115,7 +2121,7 @@ button.btn.btn-primary:hover img {
   font-family: "Geist", sans-serif !important;
   font-size: 45px;
   line-height: 46px;
-  letter-spacing: -2px;
+  letter-spacing: 0;
   position: relative;
   padding-right: 30px;
 }
@@ -2133,7 +2139,7 @@ button.btn.btn-primary:hover img {
 .fade-section h6 {
   font-weight: 800;
   font-family: "Geist", sans-serif !important;
-  letter-spacing: -0.2px;
+  letter-spacing: 0;
 }
 
 .fade-section ul li {

@@ -3,7 +3,7 @@
 <section class="innerBanner">
    <div class="container-fluid width80">
       <div class="row">
-         <h6 style="letter-spacing: -1.5px;">We’re here to support.</h6>
+         <h6>We’re here to support.</h6>
          <h1>Connect <br> with Our Experts.</h1>
          <div class="bannerbtmtext">Let’s bring your ideas to life.<img src="images/contact-me-thumb.webp" alt="prathtech"
                class="contactthumb"></div>
